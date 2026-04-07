@@ -1,0 +1,42 @@
+{
+  "name": "node-demo",
+  "version": "1.0.0",
+  "description": "node-demo",
+  "main": "server.js",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "express-generator": "^4.16.1",
+    "express-validator": "^6.3.0",
+    "jm-ez-l10n": "^1.0.0",
+    "jsonwebtoken": "^8.5.1",
+    "lodash": "^4.17.15",
+    "mongoose": "^5.12.13",
+    "mysql2": "^2.0.1",
+    "nodemon": "^3.1.14",
+    "querystring": "^0.2.0",
+    "request": "^2.88.0",
+    "sequelize": "^5.21.2",
+    "uuid": "^3.4.0",
+    "winston": "^3.2.1",
+    "winston-daily-rotate-file": "^4.4.2"
+  },
+  "devDependencies": {
+    "eslint": "^6.7.1",
+    "sequelize-cli": "^5.5.1"
+  },
+  "scripts": {
+    "start": "nodemon server.js",
+    "db:migrate": "node_modules/.bin/sequelize db:create && node_modules/.bin/sequelize db:migrate",
+    "db:model": "node_modules/.bin/sequelize model:generate --name",
+    "db:drop": "node_modules/.bin/sequelize db:drop",
+    "seed:all": "node_modules/.bin/sequelize db:seed:all",
+    "generate:seed": "node_modules/.bin/sequelize seed:generate --name",
+    "migrate:undo": "node_modules/.bin/sequelize db:migrate:undo",
+    "lint": "eslint",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}

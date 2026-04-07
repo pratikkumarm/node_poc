@@ -1,0 +1,58 @@
+const SUCCESSCODE = {
+    STANDARD: 200,
+    CREATED: 201,
+    ACCEPTED: 202,
+    NOCONTENT: 204,
+  };
+  
+  const SERVERERROR = {
+    CODE: 500,
+    MESSAGE: 'DB_ERROR',
+  };
+  
+  const PAGE404 = {
+    CODE: 404,
+    MESSAGE: 'PAGE_NOT_FOUND',
+  };
+  const NOTFOUND={
+    CODE:404,
+    MESSAGE:'NOT_FOUND'
+  }
+  const PAGE422 = {
+    CODE: 422,
+    MESSAGE: 'UNPROCESSIBLE_ENTITY',
+  };
+  const DUPLICATE={
+    CODE:409
+  };
+  const METHODNOTALLOWED={
+    CODE:405
+  };
+  const ERROR400 = 400;
+  
+  const UNAUTHORISED = {
+    CODE: 401,
+    MESSAGE: 'NOT_AUTHORIZED',
+  };
+  
+  const FORBIDDENACCESS = {
+    CODE: 403,
+    MESSAGE: 'FORBIDDENACCESS',
+  };
+  const SPOTIFYERROR={
+    CODE:417,
+    MESSAGE:'Spotify token is expired,refresh your token' 
+  };
+  module.exports = {
+    PAGE404,
+    SUCCESSCODE,
+    ERROR400,
+    FORBIDDENACCESS,
+    UNAUTHORISED,
+    SERVERERROR,
+    PAGE422,
+    NOTFOUND,
+    DUPLICATE,
+    SPOTIFYERROR,
+    METHODNOTALLOWED
+  };
